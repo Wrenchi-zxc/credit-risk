@@ -1,0 +1,8 @@
+streamlit>=1.42,<2
+graphviz>=0.20,<1
+pypdf>=5,<8
+qdrant-client>=1.13,<2
+networkx>=3.4,<4
+langgraph>=1,<2
+pydantic>=2,<3
+requests>=2.32,<3
